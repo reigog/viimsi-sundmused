@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-17",
  "sources": {
   "vald": {
    "name": "viimsi.ee",
@@ -68,6 +68,10 @@
   "ptasku": {
    "name": "Piletitasku",
    "url": "https://www.piletitasku.ee/et/event/10235"
+  },
+  "gotrail": {
+   "name": "gotrail.run",
+   "url": "https://gotrail.run/maastikujooksude-kalender/eesti/harju-maakond/viimsi"
   }
  },
  "areas": {
@@ -84,7 +88,10 @@
   "Rannarahva muuseum": "Pringi küla",
   "Rohuneeme külaväljak": "Rohuneeme küla",
   "Prangli rahvamaja": "Prangli saar",
-  "Kirowi saal": "Haabneeme alevik"
+  "Kirowi saal": "Haabneeme alevik",
+  "Viimsi staadion": "Haabneeme alevik",
+  "Randvere kool": "Randvere küla",
+  "Vimka mäepark": "Lubja küla"
  },
  "events": [
   {"title":"Eda Kommitz' näitus „Tsirkuseprintsess“","range":["2026-11-01","2026-11-29"],"t":"E–R 9–21, L 10–19; kohtumine kunstnikuga 25.11 kell 18","place":"Viimsi Artium","room":"Kunstikooli galerii","cats":["naitus"],"url":"https://viimsiartium.ee/?post_type=events&p=8741","img":"https://viimsiartium.ee/va/wp-content/uploads/2026/11/Tsirkus_1920x1080.jpg","src":"artium"},
@@ -212,6 +219,7 @@
   {"title":"Vana aasta ärasaatmine Irena bändiga","d":["2026-12-31"],"t":"Õhtul","place":"Prangli rahvamaja","cats":["kogukond","muusika"],"img":"https://pranglirahvamaja.ee/wp-content/uploads/2024/07/cropped-Rahvamaja-2-scaled-1.jpg","imgVenue":true,"src":"prangli"},
   {"title":"Viimsi TASUTA komöödiaõhtu: „Ligipääsetav stand-up“","d":["2027-01-05"],"t":"19.00","place":"Viimsi Huvikeskus","cats":["teater"],"url":"https://huvikeskus.ee/sundmus/ligipaasetav/","img":"https://huvikeskus.ee/wp-content/uploads/2026/11/FB-ja-IG-post-1080x1350px-6.png","src":"huvi","note":"Tasuta"},
   {"title":"Rännak veinimaailma","d":["2027-01-07"],"t":"19.00","place":"Viimsi Artium","room":"Tünnigalerii","cats":["tootuba"],"url":"https://viimsiartium.ee/?post_type=events&p=8872","src":"artium","note":"59 €; veiniga maalimine, degusteerimine ja elav klaverimuusika"},
+  {"title":"Viimsi Muusikakooli Bigbandi 25. juubelikontsert","d":["2027-01-08"],"t":"19.00","place":"Viimsi Artium","room":"Suur saal","cats":["muusika"],"url":"https://www.viimsihuvikoolid.ee/viimsi-muusikakool/sundmused/","src":"huvikool"},
   {"title":"Seltskonnatantsu algkursus Helen Klandorf-Sadamiga","d":["2027-01-10","2027-01-17","2027-01-24","2027-01-31","2027-02-07","2027-02-14","2027-02-28","2027-03-07"],"weekly":"pühapäeviti","t":"17.15","place":"Viimsi Huvikeskus","cats":["sport","tootuba"],"url":"https://huvikeskus.ee/sundmus/seltskonnatantsu-algkursus-helen-klandorf-sadamiga-2027/","img":"https://huvikeskus.ee/wp-content/uploads/2026/11/08052024_19.36_Rasmus-Kooskora_8994-768x512.jpg","src":"huvi","note":"8 korda, 130 €/inimene"},
   {"title":"Märt Avandi stand-up „45“","d":["2027-01-12"],"t":"19.00","place":"Viimsi Huvikeskus","cats":["teater"],"url":"https://huvikeskus.ee/sundmus/mart-avandi-stand-up-45-2027/","img":"https://huvikeskus.ee/wp-content/uploads/2026/10/Plakatid-A4-Portrate-72.png","src":"huvi","note":"Täispilet 25 €"},
   {"title":"Töötuba lapsevanematele: „Kiusamiskindel laps. Terve enesehinnangu ja turvatunde loomine“","d":["2027-01-13"],"t":"18.00–19.30","place":"Viimsi raamatukogu","cats":["tootuba","loeng"],"url":"https://viimsi.ee/sundmused","src":"vald","note":"Tasuta, eelregistreerimisega (kuni 35 osalejat)"},
@@ -225,14 +233,21 @@
   {"title":"Pille Pürg ja Inga Lunge komöödia „Täisteenus“","d":["2027-02-12"],"t":"19.00","place":"Viimsi Huvikeskus","cats":["teater"],"url":"https://huvikeskus.ee/sundmus/taisteenus/","ticket":"https://v2.piletitasku.ee/et/events/184528-taisteenus","img":"https://huvikeskus.ee/wp-content/uploads/2026/12/taisteenus-740-x-740-px-logoga.jpg","src":"huvi","note":"Pilet 28–31 €"},
   {"title":"Valentinipäeva kontsertõhtu „Üks ilus suudlus“","d":["2027-02-14"],"t":"18.00","place":"Viimsi Artium","room":"Suur saal","cats":["muusika"],"url":"https://viimsiartium.ee/?post_type=events&p=8837","img":"https://viimsiartium.ee/va/wp-content/uploads/2026/11/yksilussuudlus6-03-1-scaled.jpg","src":"artium"},
   {"title":"LendTeater: „Kahtlus“","d":["2027-02-19","2027-02-20"],"t":"19.00","place":"Viimsi Artium","cats":["teater"],"url":"https://www.piletikeskus.ee/et/e/kxtpb8","img":"https://admin.sviby.com/images/e1/fe/e1fe3428fd/e14761-cover-et-e4d.jpg","src":"sviby","note":"Lavastaja Jaak Allik"},
+  {"title":"Eesti Gruuv 1970–80ndad: Rita Ray ja Robert Linna","d":["2027-02-19"],"t":"19.00","place":"Viimsi Artium","cats":["muusika"],"url":"https://viimsiartium.ee/?post_type=events&p=8889","ticket":"https://v2.piletitasku.ee/et/events/190025-liveviimsiartium-eesti-gruuv-70-ja-80-ndad","src":"artium","note":"Iseseisvuspäeva kontsert; pilet 42–48 €"},
+  {"title":"Etendus „Alguses oli laul“ (Riina Roose ja Paavo Piik)","d":["2027-02-25"],"t":"19.00","place":"Viimsi Huvikeskus","cats":["teater","muusika"],"url":"https://huvikeskus.ee/sundmus/etendus-alguses-oli-laul/","ticket":"https://fienta.com/et/s/alguses-oli-laul","img":"https://huvikeskus.ee/wp-content/uploads/2026/12/download.webp","src":"huvi","note":"Pilet 40 €, sooduspilet 30 €"},
   {"title":"„Stockmann Yard – Kaubamaja kurikaelad“ / Vana Baskini Teater","d":["2027-03-03"],"t":"19.00","place":"Viimsi Artium","cats":["teater"],"url":"https://www.piletimaailm.com/performances/155388/buy?lang=et_EE","img":"https://viimsiartium.ee/va/wp-content/uploads/2026/05/stockmann-yard.jpeg","src":"pmaailm","note":"31–36 €"},
   {"title":"Daniel Veinbergs stand-up „Üle Prahi“","d":["2027-03-05"],"t":"19.00","place":"Viimsi Huvikeskus","cats":["teater"],"url":"https://www.piletikeskus.ee/et/events?otsing=Viimsi","src":"sviby"},
+  {"title":"Laste- ja Noorteteater REKY: „Väike nõid“","d":["2027-03-05"],"t":"11.00","place":"Viimsi Huvikeskus","cats":["teater","lastele"],"url":"https://www.piletimaailm.com/performances/75478","src":"pmaailm","note":"5+; pilet 16 €"},
   {"title":"Vanemuise Sümfooniaorkestri kontserdisari „Klassika“","d":["2027-03-06"],"t":"19.00","place":"Viimsi Artium","room":"Suur saal","cats":["muusika"],"url":"https://viimsiartium.ee/uritused/rahvusteatri-vanemuine-sumfooniaorkestri-kontserdisari-klassika/","img":"https://viimsiartium.ee/va/wp-content/uploads/2026/05/vanemuine-lai.jpeg","src":"artium"},
+  {"title":"Rein Paku komöödia „Elusuuruses“","d":["2027-03-06"],"t":"19.00","place":"Viimsi Huvikeskus","cats":["teater"],"url":"https://huvikeskus.ee/sundmus/elusuuruses/","ticket":"https://www.piletilevi.ee/piletid/NZSYYHIPSC/elusuuruses","img":"https://huvikeskus.ee/wp-content/uploads/2026/11/images.jpeg","src":"huvi","note":"Täispilet 27 €, sooduspilet 24 €"},
   {"title":"Põnevuskomöödia „Pohmell“","d":["2027-03-30"],"t":"19.00","place":"Viimsi Artium","room":"Suur saal","cats":["teater"],"url":"https://viimsiartium.ee/?post_type=events&p=8824","img":"https://viimsiartium.ee/va/wp-content/uploads/2026/11/Phmell-landscape.jpeg","src":"artium"},
   {"title":"Projektiteater Fiasko: „Maailma parim halb ema“","d":["2027-04-08"],"t":"19.00","place":"Viimsi Artium","cats":["teater"],"url":"https://www.piletikeskus.ee/et/e/ioj9ws","img":"https://admin.sviby.com/images/fd/66/fd660f4e40/s11102-share-et-a6e.jpg","src":"sviby"},
   {"title":"Teater Nuutrum: „Tõde“","d":["2027-04-23"],"t":"19.00","place":"Viimsi Huvikeskus","cats":["teater"],"url":"https://www.piletimaailm.com/performances/154892","img":"https://nuutrum.ee/wp-content/uploads/2026/11/Piletilevi-555x800-infota.png","src":"pmaailm","note":"Pilet 30 €, sooduspilet 28 €"},
   {"title":"Lauluvõistlus Viimsi Laululaps 2027","d":["2027-04-24"],"t":"11.00","place":"Viimsi Artium","room":"Blackbox","cats":["muusika","lastele"],"url":"https://viimsiartium.ee/uritused/lauluvoistlus-viimsi-laululaps-2027/","src":"artium","note":"Registreerimine koos eelsalvestusega kuni 28.03.2027"},
   {"title":"Vanemuise Sümfooniaorkestri hooaja lõppkontsert 2027","d":["2027-05-08"],"t":"19.00","place":"Viimsi Artium","room":"Suur saal","cats":["muusika"],"url":"https://viimsiartium.ee/uritused/rahvusteatri-vanemuine-sumfooniaorkestri-hooaja-loppkontsert-2027/","img":"https://viimsiartium.ee/va/wp-content/uploads/2026/05/vanemuine-lai.jpeg","src":"artium"},
+  {"title":"Viimsi Jooks 2027","d":["2027-05-15"],"place":"Viimsi staadion","cats":["sport"],"url":"https://gotrail.run/et/event/viimsi-jooks","src":"gotrail","note":"7 km jooks ja käimine, 2,3 km noortejooks, lastejooksud"},
+  {"title":"Viimsi Maraton ja poolmaraton","d":["2027-06-13"],"place":"Randvere kool","cats":["sport"],"url":"https://gotrail.run/et/event/viimsi-marathon","src":"gotrail","note":"Maastikumaraton ümber Viimsi poolsaare (ca 44 km / 25 km)"},
+  {"title":"Vimka Hill Marathon","d":["2027-07-11"],"place":"Vimka mäepark","cats":["sport"],"url":"https://gotrail.run/et/event/vimka-hill-marathon","src":"gotrail","note":"64 ringi ümber Vimka mäe; ka poolmaraton"},
   {"title":"Aavik Duo Carte Blanche #5","d":["2027-08-07"],"t":"19.00","place":"Viimsi Artium","room":"Kammersaal","cats":["muusika"],"url":"https://viimsiartium.ee/?post_type=events&p=8520","img":"https://viimsiartium.ee/va/wp-content/uploads/2026/09/7.08.12-carte-blanche-landscape.jpeg","src":"artium"},
   {"title":"Aavik Duo Carte Blanche #6","d":["2027-12-15"],"t":"19.00","place":"Viimsi Artium","room":"Kammersaal","cats":["muusika"],"url":"https://viimsiartium.ee/?post_type=events&p=8525","img":"https://viimsiartium.ee/va/wp-content/uploads/2026/09/15.12.27-carte-blanche-landscape.jpeg","src":"artium"}
  ]
